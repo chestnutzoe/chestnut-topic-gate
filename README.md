@@ -1,40 +1,33 @@
-# chestnut-topic-gate
+# Topic Gate · 选题研究
 
-**Before you write the post, check if the topic is worth making.**
+帮你在写稿之前，研究一个话题已经有哪些人讲、他们在帮谁解决什么问题，再判断你可以从哪个角度讲。
 
-This skill helps creators screen content ideas before drafting. It first tries to understand the creator from local docs such as `README.md`, `context.md`, `brand.md`, audience notes, positioning docs, or media-kit files. If it cannot find enough context, it asks a few concise questions.
+你可以带着一个粗糙想法来，也可以一次给几个备选题。它会先读你提供的背景，再使用当前可用的搜索和内容读取工具，比较同题作品的受众、封面、标题、真实开头和正文结构。取不到的资料会明确标出来，不根据标题编整条视频。
 
-Then it judges the topic with a simple verdict:
+## 例如，你可以这样问
 
-| Verdict | Meaning |
-|---|---|
-| `PASS` | The audience already cares and the topic fits the creator. |
-| `PIVOT` | The idea has something real, but the angle is too narrow, abstract, generic, or self-referential. |
-| `KILL` | The idea is mostly creator expression, weak audience demand, or poor creator fit. |
+> 我想拍“自由职业的第一个月”。先看看同类内容通常讲给谁、怎样开头。我有自己的接单记录，能从哪里讲得更具体？
 
-## What It Checks
+> 这是我想做的五个选题。结合我现有的素材，先帮我研究哪些值得做，推荐一个先开始。
 
-- Audience pain or desire
-- Cold-viewer clarity
-- Share/save/comment motive
-- Outcome promise
-- Creator fit
-- Self-indulgence risk
+> 这个 AI 工具很多人讲过了。帮我区分哪些是真正同受众的内容，哪些只是用了同一个工具，再判断我还有什么可讲。
 
-## Example Prompts
+## 最后会得到什么
 
-```text
-Use Chestnut Topic Gate to judge this idea: "Why I stopped chasing productivity."
-```
+- 一张带来源的样本表：每条内容讲给谁、怎样开头、怎样推进，以及能借鉴什么。
+- 一份综合判断：哪些需求反复出现，你有什么真实材料可以补充，哪些证据还缺。
+- 一个方向建议：**可以做（PASS）／换个角度（PIVOT）／暂时不做（KILL）**，附理由和可选角度。
 
-```text
-I want to make a RedNote post about my first month as a solo founder. Is this worth doing?
-```
+你确认研究和方向后，再进入文案创作。已有仍适用的研究可以复用，改一句话不需要重新调研。
 
-```text
-Screen these 5 newsletter ideas and tell me which one I should write first.
-```
+没有搜索或浏览工具时，也可以分析你提供的样本，但会说明研究覆盖的限制。不会保证播放量，也不会为了选题强行要求你公开私人经历。
 
-## Install
+## 开始使用
 
-After publishing this repository, install it as a plugin/skill package using your Codex or Claude plugin workflow.
+这是给支持 Skills 的 AI 工具使用的一套方法。
+
+- [读取完整 Skill](skills/chestnut-topic-gate/SKILL.md)
+- [下载仓库文件](https://github.com/chestnutzoe/chestnut-topic-gate/archive/refs/heads/main.zip)
+- [查看其他公开工具](https://github.com/chestnutzoe/chestnut-skills)
+
+把完整的 `skills/chestnut-topic-gate/` 文件夹放入所用工具的 skills 目录，保留其中的参考文件。也可以让能读取 GitHub 的 AI 从 Skill 链接开始；遇到参考文件时需要一起读取。复制链接本身不等于完成安装。
