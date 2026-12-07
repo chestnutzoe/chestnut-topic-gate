@@ -5,16 +5,23 @@
   },
   "metadata": {
     "description": "Chestnut Topic Gate: creator topic screening using local context and PASS / PIVOT / KILL before drafting content",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "chestnut-topic-gate",
       "source": "./",
       "description": "Screen content ideas before writing by reading creator context, judging audience demand, and returning PASS / PIVOT / KILL with stronger angles.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "category": "content-creation",
-      "keywords": ["creator", "content", "topic", "hook", "screening", "strategy"],
+      "keywords": [
+        "creator",
+        "content",
+        "topic",
+        "hook",
+        "screening",
+        "strategy"
+      ],
       "skills": [
         "./skills/chestnut-topic-gate"
       ]

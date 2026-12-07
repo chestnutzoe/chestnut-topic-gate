@@ -12,6 +12,10 @@ Use this skill as a pre-writing filter. Its job is to protect production time by
 
 Be strict. Do not preserve a weak topic just because it feels meaningful to the creator.
 
+## Research Before Judgment
+
+For a new topic or angle, read `references/content-research.md` and complete the content research before the six checks. Present one sample table and research insights, then a provisional verdict. Confirm research and direction before writing or audience-insight work. Research explores candidate audiences; it does not pre-confirm this piece’s audience. Reuse dated approved research for small edits. Pure proofreading and an explicit request to skip screening do not restart research.
+
 ## Step 1: Build The Creator Profile
 
 Before judging the topic, infer the user's creator context from local files whenever possible.
@@ -22,7 +26,7 @@ Look first in the current workspace and user-provided files. Prefer likely profi
 - files or folders containing `about`, `bio`, `profile`, `positioning`, `audience`, `strategy`, `content`, `voice`, `media-kit`, `sponsorship`
 - markdown, text, JSON, or YAML files that clearly describe the creator, brand, audience, offer, content pillars, or voice
 
-Use fast search tools such as `rg --files` and `rg`. Do not read secrets, credentials, private keys, environment files, or unrelated personal archives. Do not browse the internet unless the user explicitly asks.
+Use fast search tools such as `rg --files` and `rg`. Do not read secrets, credentials, private keys, environment files, or unrelated personal archives. Topic screening includes relevant public content research using available authorized tools. Limit collection to the current question; when access is missing use supplied samples and mark the verdict provisional. Never claim that source-free reasoning completed live research.
 
 Extract only what is useful for topic judgment:
 
@@ -43,6 +47,10 @@ If local context is missing or too thin, ask only the smallest useful set of que
 4. What do you want this topic to achieve?
 
 If the user gave enough topic context to make a provisional call, do not block on questions. State the assumption and continue.
+
+## Participation and Sponsor Checks
+
+State why a stranger would watch, which audience stages can benefit, what prerequisites are real, and what a beginner can use. Do not treat mature creators in examples as the only possible audience. For sponsorships, test whether the content remains valuable without the brand; otherwise PIVOT around a real viewer task.
 
 ## Step 2: Identify The Raw Topic
 
@@ -125,6 +133,10 @@ Use this shape:
 **Why:** One sentence with the main reason.
 
 **Audience cares because:** Name the real pain, desire, fear, envy, identity tension, or decision point.
+
+**Prerequisites and reach:** Who benefits, real prerequisites, and an accessible starting point.
+
+**Research basis:** Report/source links, candidate audiences, evidence gaps and date.
 
 **Cold-viewer risk:** Explain whether a stranger would understand why it matters in 3 seconds.
 
